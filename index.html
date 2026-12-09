@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hostel Mess Live Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">POWER BI PROJECT · LIVE CSV VIEW</p>
+        <h1>Hostel Mess Dashboard</h1>
+        <p class="subtle">Refreshable meal service, attendance, and student usage overview.</p>
+      </div>
+      <button id="refreshBtn" class="refresh">↻ Refresh data</button>
+    </header>
+
+    <section class="controls card">
+      <label>Date <select id="dateFilter"><option value="all">All dates</option></select></label>
+      <label>Meal type <select id="mealFilter"><option value="all">All meals</option></select></label>
+      <label>Course <select id="courseFilter"><option value="all">All courses</option></select></label>
+      <span id="status" class="status">Loading…</span>
+    </section>
+
+    <section class="kpis">
+      <article class="kpi card"><span>Total servings</span><strong id="servings">—</strong><small>selected period</small></article>
+      <article class="kpi card"><span>Unique students</span><strong id="uniqueStudents">—</strong><small>meal scans</small></article>
+      <article class="kpi card"><span>Attendance scans</span><strong id="scanCount">—</strong><small>filtered records</small></article>
+      <article class="kpi card"><span>Active students</span><strong id="activeStudents">—</strong><small>current roster</small></article>
+    </section>
+
+    <section class="grid">
+      <article class="card chart-card"><div class="card-heading"><h2>Servings by meal</h2><span id="mealTotal"></span></div><div id="mealChart" class="bars"></div></article>
+      <article class="card chart-card"><div class="card-heading"><h2>Attendance by course</h2><span id="courseTotal"></span></div><div id="courseChart" class="bars"></div></article>
+    </section>
+
+    <section class="card table-card"><div class="card-heading"><h2>Student usage</h2><span id="tableSummary"></span></div><div class="table-wrap"><table><thead><tr><th>Student</th><th>Course</th><th>Meals</th><th>Attendance days</th><th>Status</th></tr></thead><tbody id="studentTable"></tbody></table></div></section>
+    <footer>Data source: <code>data/*.csv</code> · Edit the CSV files and press Refresh to update this dashboard.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

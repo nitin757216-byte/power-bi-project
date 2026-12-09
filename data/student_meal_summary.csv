@@ -1,0 +1,4 @@
+﻿student_id,student_code,course,active,total_meals,days_with_attendance
+1,STU001,BSc,1,2,1
+2,STU002,BSc,1,2,2
+3,STU003,BCom,1,1,1

@@ -1,0 +1,6 @@
+﻿attendance_id,student_id,student_code,course,meal_type,service_date,scanned_at,scan_hour
+1,1,STU001,BSc,Breakfast,2026-11-28,2026-11-28 08:05:00,8
+2,2,STU002,BSc,Breakfast,2026-11-28,2026-11-28 08:12:00,8
+3,1,STU001,BSc,Lunch,2026-11-28,2026-11-28 13:10:00,13
+4,3,STU003,BCom,Dinner,2026-11-28,2026-11-28 20:02:00,20
+5,2,STU002,BSc,Lunch,2026-11-29,2026-11-29 13:04:00,13
