@@ -24,3 +24,7 @@ Import the four CSV files into Power BI Desktop:
 5. Publish the report to Power BI Service when a signed-in workspace is available.
 
 The live web dashboard is included because Power BI Desktop was not installed in the build environment; the CSV layout is intentionally kept Power BI-compatible.
+
+## SQL version
+
+The `sql/` folder contains a SQL Server schema and the queries used by the dashboard. In SQL Server Management Studio, run `sql/schema.sql`, load the CSV rows into the four tables, then run `sql/dashboard_queries.sql`. In Power BI, choose **Get data → SQL Server**, select the database, and use these tables or queries for the report.
